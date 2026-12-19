@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MINECRAFT — L'aventure infinie commence ici</title>
+  <meta name="description" content="Découvrez Minecraft : explorez, construisez et survivez dans un monde infini généré procéduralement." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="noise" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="logo" href="#hero">
+      <span class="logo-cube" aria-hidden="true"></span>
+      <span class="logo-text">MINECRAFT</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#modes">Modes de jeu</a>
+      <a href="#world">Le monde</a>
+      <a href="#features">Fonctionnalités</a>
+      <a href="#community">Communauté</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="#play">Jouer maintenant</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="parallax-layer layer-far" data-speed="12"></div>
+        <div class="parallax-layer layer-mid" data-speed="28"></div>
+        <div class="parallax-layer layer-near" data-speed="55"></div>
+        <div class="hero-vignette"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-kicker reveal">Le jeu bac à sable ultime</p>
+        <h1 class="hero-title">
+          <span class="line reveal">EXPLORE.</span>
+          <span class="line reveal">CONSTRUIS.</span>
+          <span class="line reveal accent">SURVIS.</span>
+        </h1>
+        <p class="hero-sub reveal">Un monde infini de blocs généré procéduralement, où votre imagination est la seule limite.</p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-primary" href="#play">Jouer gratuitement</a>
+          <a class="btn btn-ghost" href="#modes">Découvrir les modes</a>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>200 MILLIONS DE JOUEURS</span><i>◆</i>
+        <span>MONDE INFINI</span><i>◆</i>
+        <span>CRÉATIVITÉ SANS LIMITE</span><i>◆</i>
+        <span>SURVIE • AVENTURE • COMMUNAUTÉ</span><i>◆</i>
+        <span>200 MILLIONS DE JOUEURS</span><i>◆</i>
+        <span>MONDE INFINI</span><i>◆</i>
+        <span>CRÉATIVITÉ SANS LIMITE</span><i>◆</i>
+        <span>SURVIE • AVENTURE • COMMUNAUTÉ</span><i>◆</i>
+      </div>
+    </div>
+
+    <!-- MODES DE JEU -->
+    <section class="section" id="modes">
+      <h2 class="section-title reveal">Choisissez votre <span class="accent">aventure</span></h2>
+      <p class="section-sub reveal">Quatre façons de vivre l'expérience Minecraft.</p>
+      <div class="cards">
+        <article class="card reveal">
+          <div class="card-icon survival" aria-hidden="true"></div>
+          <h3>Survie</h3>
+          <p>Récupérez des ressources, craftez votre équipement et affrontez les monstres lorsque la nuit tombe. Jusqu'où irez-vous ?</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon creative" aria-hidden="true"></div>
+          <h3>Créatif</h3>
+          <p>Des blocs illimités, le vol libre et aucune limite : donnez vie à vos constructions les plus ambitieuses.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon adventure" aria-hidden="true"></div>
+          <h3>Aventure</h3>
+          <p>Explorez des cartes créées par la communauté, résolvez des énigmes et vivez des histoires uniques.</p>
+        </article>
+        <article class="card reveal">
+          <div class="card-icon hardcore" aria-hidden="true"></div>
+          <h3>Hardcore</h3>
+          <p>Une seule vie, difficulté maximale. Chaque décision compte dans ce mode où la mort est définitive.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- LE MONDE -->
+    <section class="section world" id="world">
+      <div class="world-text">
+        <h2 class="section-title reveal">Un monde <span class="accent">infiniment</span> vaste</h2>
+        <p class="reveal">Des montagnes enneigées aux océans profonds, des jungles luxuriantes aux déserts arides : chaque monde est généré procéduralement et s'étend sur des millions de blocs dans chaque direction.</p>
+        <p class="reveal">Explorez des donjons secrets, des temples enfouis, des villages, et affrontez le dragon de l'End dans une dimension au-delà du monde ordinaire.</p>
+        <div class="stats reveal">
+          <div class="stat"><span class="stat-num" data-count="200">0</span><span class="stat-unit">M+</span><span class="stat-label">joueurs</span></div>
+          <div class="stat"><span class="stat-num" data-count="8">0</span><span class="stat-unit">Go+</span><span class="stat-label">de mondes générés</span></div>
+          <div class="stat"><span class="stat-num" data-count="100">0</span><span class="stat-unit">M+</span><span class="stat-label">mondes créés</span></div>
+        </div>
+      </div>
+      <div class="world-visual reveal" aria-hidden="true">
+        <div class="floating-cube c1"></div>
+        <div class="floating-cube c2"></div>
+        <div class="floating-cube c3"></div>
+        <div class="floating-cube c4"></div>
+        <div class="floating-cube c5"></div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <h2 class="section-title reveal">Pourquoi <span class="accent">Minecraft</span> ?</h2>
+      <div class="features">
+        <div class="feature reveal">
+          <span class="feature-num">01</span>
+          <h3>Liberté totale</h3>
+          <p>Aucun objectif imposé : minez, farmez, combattez ou bâtissez des cathédrales pixelisées. C'est votre histoire.</p>
+        </div>
+        <div class="feature reveal">
+          <span class="feature-num">02</span>
+          <h3>Multijoueur</h3>
+          <p>Rejoignez des serveurs avec vos amis, coopérez sur des méga-projets ou défiez-les en PvP.</p>
+        </div>
+        <div class="feature reveal">
+          <span class="feature-num">03</span>
+          <h3>Mods & contenu</h3>
+          <p>Des milliers de mods et de packs de ressources transforment le jeu à l'infini, gratuitement.</p>
+        </div>
+        <div class="feature reveal">
+          <span class="feature-num">04</span>
+          <h3>Sur tous les écrans</h3>
+          <p>PC, consoles, mobiles : votre monde vous suit partout grâce à la cross-play.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMMUNAUTÉ -->
+    <section class="section community" id="community">
+      <h2 class="section-title reveal">Rejoignez la <span class="accent">communauté</span></h2>
+      <p class="section-sub reveal">Des millions de créateurs, de bâtisseurs et d'aventuriers.</p>
+      <div class="community-grid reveal">
+        <div class="community-card"><strong>YouTube</strong><span>Des millions de tutoriels et let's play</span></div>
+        <div class="community-card"><strong>Marketplace</strong><span>Skins, mondes et mods officiels</span></div>
+        <div class="community-card"><strong>Serveurs</strong><span>Des milliers de serveurs communautaires</span></div>
+        <div class="community-card"><strong>Événements</strong><span>Minecraft Live et mises à jour annuelles</span></div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section cta" id="play">
+      <div class="cta-box reveal">
+        <h2>Prêt à poser votre <span class="accent">premier bloc</span> ?</h2>
+        <p>Rejoignez plus de 200 millions de joueurs dès aujourd'hui.</p>
+        <a class="btn btn-primary btn-big" href="#hero">Commencer l'aventure</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <a class="logo" href="#hero">
+        <span class="logo-cube" aria-hidden="true"></span>
+        <span class="logo-text">MINECRAFT</span>
+      </a>
+      <p class="footer-note">Site de présentation non officiel — fan made. Minecraft est une marque de Mojang Studios / Microsoft.</p>
+      <div class="footer-links">
+        <a href="#modes">Modes</a>
+        <a href="#world">Le monde</a>
+        <a href="#features">Fonctionnalités</a>
+        <a href="#play">Jouer</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
